@@ -10,7 +10,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmedyasserengineer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmedyasserengineer)
 [![Email](https://img.shields.io/badge/Email-ahmed.yasser200622@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.yasser200622@gmail.com)
-[![Certificates](https://img.shields.io/badge/Certificates-Google_Drive-10B981?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1uPjUoi0iPRScUH2OiKtiJXWl2JkM3lxP)
 
 </div>
 
